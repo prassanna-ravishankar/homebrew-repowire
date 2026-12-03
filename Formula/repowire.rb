@@ -6,23 +6,23 @@ class Repowire < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.21.3/repowire_0.21.3_darwin_arm64.tar.gz"
-      sha256 "e8b533e826655155e7d1f3633bdab10c684d32dd231f9716d45cc4971e21401e"
+      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.22.0/repowire_0.22.0_darwin_arm64.tar.gz"
+      sha256 "e7378db6f13e3a7b55bdf6afa532bd3a56e84f8cf00c632f38aff6e0a58f5512"
     end
     on_intel do
-      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.21.3/repowire_0.21.3_darwin_amd64.tar.gz"
-      sha256 "3ca947c37db6b0d59b595b1bf5d10376942031ba03278dfacdf142626d68d378"
+      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.22.0/repowire_0.22.0_darwin_amd64.tar.gz"
+      sha256 "997abc2b40246370fd7153194ddd0b2e5c462a90211cfd3689d5e7f05d4a56f8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.21.3/repowire_0.21.3_linux_arm64.tar.gz"
-      sha256 "046f556b1b0bc5d280027b0974a007190fc1bdd432f6a14976ea05470cd24a5e"
+      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.22.0/repowire_0.22.0_linux_arm64.tar.gz"
+      sha256 "d4d4f4b8699c5949fc6991ea6d06ebcff01c82035a974a4a425c13b725ebb065"
     end
     on_intel do
-      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.21.3/repowire_0.21.3_linux_amd64.tar.gz"
-      sha256 "0863f148cac7fd5ffbedf7ca00f25891ea6a2db3d6de24c9dc4272e45f49b8be"
+      url "https://github.com/prassanna-ravishankar/repowire/releases/download/v0.22.0/repowire_0.22.0_linux_amd64.tar.gz"
+      sha256 "03ddffbaa4662e6ce6aabb65beff855550b2db1f5f1d9b66cc80b3e09ec36723"
     end
   end
 
